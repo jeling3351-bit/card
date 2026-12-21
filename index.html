@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>벤츠 이동건 모바일 명함</title>
+<meta name="claude:search" content="메르세데스-벤츠 공식딜러 모터원 고양전시장 세일즈 컨설턴트의 모바일 명함 페이지. 검정 명함 위에 전화, 문자, 네이버 블로그, 유튜브, 이달의 프로모션, 지도 길찾기 버튼을 눌러 바로 연결한다. 디지털 명함, 전자 명함, 링크 모음 페이지.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{color-scheme:dark;--bg:#050506;--panel:#141518;--line:#2a2c31;--ink:#f4f5f7;--sub:#a3a7ae;--dim:#6f737a;--silver:#c9ccd1}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+main{max-width:520px;margin:0 auto;padding:max(20px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(28px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--silver);outline-offset:3px}
+
+.card{position:relative;aspect-ratio:16/10;border-radius:18px;padding:22px 22px 20px;overflow:hidden;
+ background:radial-gradient(120% 90% at 85% 10%,#26282d 0%,#101113 48%,#060607 100%);
+ border:1px solid #23252a;box-shadow:0 18px 40px -18px #000,inset 0 1px 0 #ffffff14;display:flex;flex-direction:column;justify-content:flex-end}
+.card .star{position:absolute;top:18px;right:18px;width:30%;max-width:150px}
+.card .brand{position:absolute;top:22px;left:22px;font-size:12px;color:var(--sub)}
+.card h1{margin:0;font-size:clamp(30px,9vw,42px);line-height:1.05;font-weight:700;letter-spacing:-.01em}
+.card h1 small{font-size:.45em;font-weight:600;color:var(--silver);margin-left:6px}
+.card .en{margin-top:6px;font-size:15px;color:var(--silver)}
+.card .role{margin-top:2px;font-size:14px;color:var(--sub)}
+
+.main-act{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:16px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;border-radius:14px;font-weight:700;font-size:17px;border:1px solid var(--line);background:var(--panel);cursor:pointer}
+.btn.pri{background:#f4f5f7;color:#0b0b0c;border-color:#f4f5f7}
+.btn svg{width:20px;height:20px;flex:none}
+.num{margin:10px 2px 0;display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--sub);font-size:14px}
+.num b{color:var(--ink);font-size:18px;font-weight:700;letter-spacing:.01em}
+.mini{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--silver);font-size:14px;font-weight:600;cursor:pointer;flex:none}
+
+h2{font-size:14px;font-weight:600;color:var(--dim);margin:28px 2px 10px}
+.links{display:grid;gap:10px}
+.row{display:flex;align-items:center;gap:14px;min-height:72px;padding:12px 16px;border-radius:14px;background:var(--panel);border:1px solid var(--line)}
+.row .ic{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;flex:none}
+.row .ic svg{width:22px;height:22px}
+.row .t{flex:1}
+.row .t b{display:block;font-size:17px;font-weight:700;line-height:1.3}
+.row .t span{display:block;font-size:14px;color:var(--sub);overflow-wrap:anywhere}
+.row .go{color:var(--dim);flex:none}
+.ic.blog{background:#03c75a}.ic.yt{background:#ff0000}.ic.promo{background:#e9eaec}.ic.mail{background:#2b2d33}.ic.web{background:#2b2d33}
+
+dl{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:6px 16px}
+dl div{display:grid;grid-template-columns:72px minmax(0,1fr);gap:8px;padding:11px 0;border-bottom:1px solid #202227}
+dl div:last-child{border-bottom:0}
+dt{color:var(--dim);font-size:13px;font-weight:600;padding-top:2px}
+dd{margin:0;font-size:16px;overflow-wrap:anywhere}
+dd a{text-decoration:underline;text-decoration-color:#4a4d54;text-underline-offset:3px}
+
+.addr{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.addr p{margin:0}
+.addr .ko{font-size:16px;font-weight:600}
+.addr .en2{font-size:13px;color:var(--sub);margin-top:4px}
+.maps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.maps .btn{min-height:48px;font-size:15px;font-weight:600}
+
+footer{margin-top:28px;text-align:center;font-size:13px;color:var(--dim);line-height:1.6}
+#toast{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom));transform:translateX(-50%);background:#f4f5f7;color:#0b0b0c;padding:10px 18px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s}
+#toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){#toast{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <section class="card" aria-label="명함">
+    <img class="star" src="star.webp" alt="메르세데스-벤츠 엠블럼">
+    <div class="brand">Mercedes-Benz · MotorOne</div>
+    <h1>이동건<small>차장</small></h1>
+    <div class="en">Donggeon Lee</div>
+    <div class="role">Sales Consultant | 고양전시장 영업부</div>
+  </section>
+
+  <div class="main-act">
+    <a class="btn pri" id="call" href="tel:01091115112">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      전화하기
+    </a>
+    <a class="btn" id="sms" href="sms:01091115112">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H11l-6 4V6a2 2 0 0 1 2-2z"/></svg>
+      문자 보내기
+    </a>
+  </div>
+  <div class="num"><span>휴대폰 <b>010-9111-5112</b></span><button class="mini" type="button" id="cpNum">번호 복사</button></div>
+
+  <h2>영상과 글로 먼저 만나보세요</h2>
+  <div class="links">
+    <a class="row" href="https://www.youtube.com/@benzgusto" target="_blank" rel="noopener">
+      <span class="ic yt"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M9 7.5v9l7.5-4.5z"/></svg></span>
+      <span class="t"><b>유튜브 · 벤츠 이동건</b><span>youtube.com/@benzgusto</span></span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+    <a class="row" href="https://blog.naver.com/mypleasure_-" target="_blank" rel="noopener">
+      <span class="ic blog"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6 5h4.2l3.7 6.2V5H18v14h-4.2l-3.7-6.2V19H6z"/></svg></span>
+      <span class="t"><b>네이버 블로그</b><span>blog.naver.com/mypleasure_-</span></span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+    <a class="row" href="https://claude.ai/artifact/TxDqircM68KnWxtiqXBWoq" target="_blank" rel="noopener">
+      <span class="ic promo"><svg viewBox="0 0 24 24" fill="#0b0b0c" aria-hidden="true"><path d="M3 11.5 11.5 3H20a1 1 0 0 1 1 1v8.5L12.5 21a1.5 1.5 0 0 1-2.1 0L3 13.6a1.5 1.5 0 0 1 0-2.1zM16.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg></span>
+      <span class="t"><b>이달의 프로모션</b><span>차종별 할인 조건과 바로 출고 가능한 차</span></span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+  </div>
+
+  <h2>연락처</h2>
+  <dl>
+    <div><dt>TEL</dt><dd><a href="tel:023819999">02 381 9999</a></dd></div>
+    <div><dt>FAX</dt><dd>031 967 2585</dd></div>
+    <div><dt>E-MAIL</dt><dd><a href="mailto:dong-geon.lee@motorone.co.kr">dong-geon.lee@motorone.co.kr</a></dd></div>
+    <div><dt>WEB</dt><dd><a href="https://www.motorone.co.kr" target="_blank" rel="noopener">www.motorone.co.kr</a></dd></div>
+  </dl>
+
+  <h2>오시는 길 · 고양전시장</h2>
+  <div class="addr">
+    <p class="ko">경기도 고양시 덕양구 의장로 110(도내동)</p>
+    <p class="en2">우 10551 · 110, Uijang-ro, Deogyang-gu, Goyang-si, Gyeonggi-do, Korea</p>
+    <div class="maps">
+      <a class="btn" href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B3%A0%EC%96%91%EC%8B%9C%20%EB%8D%95%EC%96%91%EA%B5%AC%20%EC%9D%98%EC%9E%A5%EB%A1%9C%20110" target="_blank" rel="noopener">네이버 지도</a>
+      <a class="btn" href="https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B3%A0%EC%96%91%EC%8B%9C%20%EB%8D%95%EC%96%91%EA%B5%AC%20%EC%9D%98%EC%9E%A5%EB%A1%9C%20110" target="_blank" rel="noopener">카카오맵</a>
+      <button class="btn" type="button" id="cpAddr">주소 복사</button>
+    </div>
+  </div>
+
+  <footer>메르세데스-벤츠 코리아 공식딜러 (주)모터원<br>Motorone Co., Ltd.</footer>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+{
+  const toast = document.getElementById('toast');
+  let tm;
+  const say = (t) => { toast.textContent = t; toast.classList.add('on'); clearTimeout(tm); tm = setTimeout(() => toast.classList.remove('on'), 1800); };
+  const copy = async (text, done) => {
+    try { await navigator.clipboard.writeText(text); say(done); }
+    catch (e) { say('복사가 안 되면 길게 눌러 복사해 주세요'); }
+  };
+  document.getElementById('cpNum').addEventListener('click', () => copy('010-9111-5112', '번호를 복사했어요'));
+  document.getElementById('cpAddr').addEventListener('click', () => copy('경기도 고양시 덕양구 의장로 110(도내동) 메르세데스-벤츠 고양전시장', '주소를 복사했어요'));
+  const sms = document.getElementById('sms');
+  const ios = /iPad|iPhone|iPod/.test(navigator.userAgent);
+  sms.href = 'sms:01091115112' + (ios ? '&' : '?') + 'body=' + encodeURIComponent('이동건 차장님, 명함 보고 연락드립니다. ');
+}
+</script>
+</body>
+</html>
